@@ -1,4 +1,3 @@
-# How To Install
 1. Get lilygo T-Watch 2020 v2 ( any version is fine ).
 2. Install Arduino IDE
 3. ESP32 boards in Arduino IDE using (https://dl.espressif.com/dl/package_esp32_index.json), 

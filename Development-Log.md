@@ -1,4 +1,3 @@
-## Logs:  
 > 22-08-2021
 1. Use bluetooth to reset wifi ssid and password
 2. WebServer on 192.168.1.11
